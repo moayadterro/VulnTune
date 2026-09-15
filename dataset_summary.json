@@ -1,0 +1,99 @@
+{
+  "total_unique_records": 179704,
+  "per_split_counts": {
+    "train": 144007,
+    "test": 17770,
+    "val": 17927
+  },
+  "per_split_label_balance": {
+    "train": {
+      "VULNERABLE": 16048,
+      "NOT VULNERABLE": 127959
+    },
+    "test": {
+      "VULNERABLE": 1990,
+      "NOT VULNERABLE": 15780
+    },
+    "val": {
+      "VULNERABLE": 1945,
+      "NOT VULNERABLE": 15982
+    }
+  },
+  "per_split_languages": {
+    "train": {
+      "Go": 394,
+      "PHP": 3587,
+      "JavaScript": 2245,
+      "Python": 2666,
+      "shell": 65,
+      "C/C++": 130233,
+      "Java": 1925,
+      "rust": 28,
+      "xml": 175,
+      "scala": 38,
+      "ruby": 658,
+      "json": 152,
+      "C#": 294,
+      "perl": 18,
+      "coffeescript": 14,
+      "yaml": 33,
+      "html": 120,
+      "css": 6,
+      "actionscript": 25,
+      "Swift": 127,
+      "unknown": 922,
+      "Ruby": 106,
+      "Fortran": 124,
+      "Kotlin": 52
+    },
+    "test": {
+      "Go": 59,
+      "Python": 322,
+      "shell": 12,
+      "Java": 242,
+      "C/C++": 16046,
+      "JavaScript": 282,
+      "PHP": 447,
+      "yaml": 3,
+      "C#": 29,
+      "json": 23,
+      "ruby": 70,
+      "html": 18,
+      "css": 6,
+      "rust": 4,
+      "xml": 19,
+      "perl": 2,
+      "coffeescript": 4,
+      "unknown": 129,
+      "Swift": 17,
+      "Kotlin": 8,
+      "Ruby": 19,
+      "Fortran": 9
+    },
+    "val": {
+      "Python": 333,
+      "PHP": 377,
+      "C/C++": 16347,
+      "shell": 6,
+      "json": 15,
+      "Go": 44,
+      "JavaScript": 276,
+      "Java": 229,
+      "html": 12,
+      "ruby": 68,
+      "yaml": 2,
+      "rust": 2,
+      "scala": 4,
+      "xml": 14,
+      "css": 6,
+      "C#": 28,
+      "coffeescript": 4,
+      "actionscript": 2,
+      "Ruby": 12,
+      "unknown": 106,
+      "Kotlin": 12,
+      "Fortran": 11,
+      "Swift": 17
+    }
+  }
+}
